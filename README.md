@@ -103,7 +103,7 @@ Product Object Structure:
 ### Installation
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/cruds-product-management.git
+   git clone https://github.com/AbdelhamidSherif/cruds-product-management.git
    cd cruds-product-management
    ```
 
@@ -221,9 +221,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/AbdelhamidSherif)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/abdelhamid-sherif)
+**Abdelhamid Sherif**
+- GitHub: [@AbdelhamidSherif](https://github.com/AbdelhamidSherif)
+- LinkedIn: [Abdelhamid Sherif](https://linkedin.com/in/abdelhamid-sherif)
 
 ## 📞 Support
 
